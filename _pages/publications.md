@@ -27,7 +27,12 @@ Full collection of publications on <a href="https://scholar.google.com/citations
 
 **2026**
 
+Yilun Liu\*, **Ruihong Qiu**, Zi Huang, TRN-R1-Zero: Text-rich Network Reasoning via LLMs with
+Reinforcement Learning Only, in *Annual Meeting of the Association for Computational Linguistics (ACL) 2026, (Main, CORE A\*, **Oral**)*
+
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Does Homophily Help in Robust Test-time Node Classification?, in *ACM International Conference on Web Search and Data Mining (WSDM) 2026 (CORE A, **Oral**)*
+
+Yanran Tang, **Ruihong Qiu**, Yilun Liu, Xue Li, Zi Huang, LEXA: Legal case retrieval via graph contrastive learning with contextualised LLM embeddings, in *World Wide Web Journal*
 
 **2025**
 

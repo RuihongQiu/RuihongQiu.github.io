@@ -11,14 +11,16 @@ redirect_from:
 
 I am currently an Assistant Professor and an ARC DECRA fellow (2025-2028) in <a href="https://eecs.uq.edu.au/" target="_blank"> School of Electrical Engineering and Computer Science (EECS)</a> at <a href="https://www.uq.edu.au" target="_blank"> The University of Queensland (UQ)</a>. Here is my short <a href="./bio">bio</a>.
 
-My research focuses on data science methods, including theory and application in:
-1. **Graph Foundation Models**. Text-attributed graph and multimodal graph with (M)LLMs; General graph foundation models and adaptation etc.
-2. **Information Retrieval**. (M)LLMs in IR/RecSys.
-3. **RL Tuning in LLMs**. Reasoning, post-training of (D)LLMs.
+My current research mainly focuses on:
+1. **LLM post-training**.
+2. **Agentic RL**.
+3. **Diffusion LLM**.
+
+Previously, I worked on IR, RecSys, GNNs, and GFMs.
 
 Recruitment
 =====
-I am actively looking for **(1-2) self-motivated PhD students in Year 2026, all fully funded!**
+I am actively looking for **(1-2) self-motivated PhD students in Year 2027, all fully funded!**
 * <a href="./recruit-phd">[For prospective PhD students]</a> <a href="./recruit-phd-cn">/ [博士招生中文]</a>.
 * <a href="./recruit-thesis">[For master thesis, bachelor honours or Summer/Winter Research students at UQ]</a>.
 * <a href="./recruit-intern">[For interns / visitors]</a>.
@@ -44,6 +46,32 @@ td, th {
    border: none!important;
 }
 </style>
+
+## LLM Post-training
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://pbs.twimg.com/media/HGe1yq7aAAADq5s?format=jpg&name=4096x4096" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only
+</strong>
+              <br>
+              Yilun Liu, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              ACL 2026 (<strong>Main, Oral</strong>)
+              <br>
+            <a href="https://arxiv.org/abs/2604.19070" target="_blank">arXiv</a> /
+              <a href="https://github.com/superallen13/TRN-R1-Zero" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We introduce TRN-R1-Zero, a RL-based LLM post-training method for effective reasoning over text-rich networks, such as citation, hyperlink, social and co-purchase domains.
+              </p>
+            </td>
+          </tr>
+</tbody>
+</table>
 
 ## Out-of-distribution on Graphs
 
@@ -243,209 +271,21 @@ td, th {
 </tbody>
 </table>
 
-
-## Recommender Systems
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/overrec.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Beyond Double Ascent via Recurrent Neural Tangent Kernel in Sequential Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Zi Huang, Hongzhi Yin
-              <br>
-              ICDM 2022
-              <br>
-              <a href="https://arxiv.org/abs/2209.03735" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/OverRec" target="_blank">code</a> /
-              <a href="https://www.youtube.com/watch?v=_jtvL4ROmq0&ab_channel=RuihongQiu" target="_blank">video</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce shared input-output embedding Recurrent Neural Tangent Kernel to sequential recommendation (OverRec). 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/duorec.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Contrastive Learning for Representation Degeneration Problem in Sequential Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Zi Huang, Hongzhi Yin, Zijian Wang
-              <br>
-              WSDM 2022
-              <br>
-              <a href="https://arxiv.org/abs/2110.05730" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/DuoRec" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We discover and find the cause of representation degeneration problem in sequential recommendation (DuoRec). A contrastive learning regularisation is applied to enforce the distribution to be uniform.
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/mminforec.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Memory Augmented Multi-Instance Contrastive Predictive Coding for Sequential Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Zi Huang, Hongzhi Yin
-              <br>
-              ICDM 2021
-              <br>
-              <a href="https://arxiv.org/abs/2109.00368" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/MMInfoRec" target="_blank">code</a> /
-              <a href="https://www.youtube.com/watch?v=n32W2HAJrgQ&ab_channel=UQMMLab" target="_blank">video</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce multi-instance NCE loss to enhance the side-information based item representation learning (MMInfoRec) in sequential recommendation. 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/causalrec.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>CausalRec: Causal Inference for Visual Debiasing in Visually-Aware Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Sen Wang, Zhi Chen, Hongzhi Yin, Zi Huang
-              <br>
-              ACM MM 2021 (oral)
-              <br>
-              <a href="https://arxiv.org/abs/2107.02390" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/cornac/tree/master/cornac/models/causalrec" target="_blank">code</a> /
-              <a href="https://www.youtube.com/watch?v=IIok9qC6aFg&ab_channel=UQMMLab" target="_blank">video</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a structural causal graph to debias the visual bias in item recommendation (CausalRec). 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/posrec.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Exploiting Positional Information for Session-based Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Zi Huang, Tong Chen, Hongzhi Yin
-              <br>
-              TOIS 2021
-              <br>
-              <a href="https://arxiv.org/abs/2107.00846" target="_blank">arXiv</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a dual positional encoding to theoretically characterise and represent the positional information (PosRec) in session-based recommendation. 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/gag.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>GAG: Global Attributed Graph Neural Network for Streaming Session-based Recommendation</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Hongzhi Yin, Zi Huang, Tong Chen
-              <br>
-              SIGIR 2020
-              <br>
-              <a href="https://arxiv.org/abs/2007.02747" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/GAG" target="_blank">code</a> /
-              <a href="https://www.youtube.com/watch?v=aFAMadUTsF0&ab_channel=UQMMLab" target="_blank">video</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a global attributed graph (GAG) neural network for streaming session-based recommendation. 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/globalgraph.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Exploiting Cross-session Information for Session-based Recommendation with Graph Neural Networks</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Jingjing Li, Zi Huang, Hongzhi Yin
-              <br>
-              TOIS 2020
-              <br>
-              <a href="https://arxiv.org/abs/2107.00852" target="_blank">arXiv</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a global graph to model cross session information in session-based recommendation. 
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/fgnn.JPG" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>Rethinking the Item Order in Session-based Recommendation with Graph Neural Networks</strong>
-              <br>
-              <strong>Ruihong Qiu</strong>, Jingjing Li, Zi Huang, Hongzhi Yin
-              <br>
-              CIKM 2019
-              <br>
-              <a href="https://arxiv.org/abs/1911.11942" target="_blank">arXiv</a> /
-              <a href="https://github.com/RuihongQiu/FGNN" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a Full Graph Neural Network (FGNN) for to model a session as graph in session-based recommendation. 
-              </p>
-            </td>
-          </tr>
-</tbody>
-</table>
-
-## Water Management with Data Science
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/n2o.jpeg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>An integrated first principal and deep learning approach for modeling nitrous oxide emissions from wastewater treatment plants</strong>
-              <br>
-              Kaili Li, Haoran Duan, Linfeng Liu, <strong>Ruihong Qiu</strong>, Ben van den Akker, Bing-Jie Ni, Tong Chen, Hongzhi Yin, Zhiguo Yuan, Liu Ye
-              <br>
-              Environmental Science & Technology 2022
-              <br>
-              <a href="https://pubs.acs.org/doi/pdf/10.1021/acs.est.1c05020" target="_blank">PDF</a>
-              <p></p>
-              <p></p>
-              <p>
-                We use sequential modelling in deep learning to predict the amount of emitted N<sub>2</sub>O with green-house effect.
-              </p>
-            </td>
-          </tr>
-</tbody>
-</table>
-
 Team
 =====
+* Xiaoguang Qiao, UQ EECS PhD (1.2026-, co-advise with Helen Huang and Yujun Cai)
+* Xiaoqian Hu, UQ EECS PhD (10.2025-, co-advise with Sen Wang)
+* Chenke Xu, UQ EECS PhD (7.2025-, co-advise with Xue Li)
 * Boyu Luo, UQ EECS PhD (7.2024-, co-advise with Helen Huang and Guangdong Bai)
-* Yi Zhang, UQ EECS PhD (7.2024-, co-advise with Sen Wang and Jiajun Liu)
 * <a href="https://yanjiangjerry.github.io/" target="_blank"> Yan Jiang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://www.linkedin.com/in/danny-wang-374581217/" target="_blank"> Danny Wang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://www.linkedin.com/in/hrishi-patel24/" target="_blank"> Hrishikesh Patel</a>, UQ EECS PhD (4.2023, co-advise with Sen Wang)
 * <a href="https://www.linkedin.com/in/yilun-allen-liu-a6b7b7190/" target="_blank"> Yilun Liu</a>, UQ EECS PhD (1.2023-, co-advise with Helen Huang)
-* <a href="https://acweb.uq.edu.au/profile/1183/jingyu" target="_blank"> Jingyu Ge</a>, UQ ACWEB PhD (1.2022-, co-advise with Zhiguo Yuan, Helen Huang, and Jiuling Li)
+
+Alumni
+=====
+* Yi Zhang, UQ EECS PhD -> SMU Postdoc (7.2024-12.2025, co-advise with Sen Wang and Jiajun Liu)
+* <a href="https://acweb.uq.edu.au/profile/1183/jingyu" target="_blank"> Jingyu Ge</a>, UQ ACWEB PhD -> UQ ACWEB Postdoc (1.2022-12.2025, co-advise with Zhiguo Yuan, Helen Huang, and Jiuling Li)
 
 <!-- Teaching
 =====
@@ -467,6 +307,6 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 16/10/2025.
+Updated on 22/04/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>
