@@ -27,12 +27,20 @@ Full collection of publications on <a href="https://scholar.google.com/citations
 
 **2026**
 
+Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
+
+Yan Jiang\*, **Ruihong Qiu**, Zi Huang, GFMate: Empowering Graph Foundation Models with Pre-training-agnostic Test-time Prompt Tuning, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
+
+Danny Wang\*, **Ruihong Qiu**, Zi Huang, What Information Matters? Graph Out-of-Distribution Detection via Tri-Component Information Decomposition, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
+
 Yilun Liu\*, **Ruihong Qiu**, Zi Huang, TRN-R1-Zero: Text-rich Network Reasoning via LLMs with
-Reinforcement Learning Only, in *Annual Meeting of the Association for Computational Linguistics (ACL) 2026, (Main, CORE A\*, **Oral**)*
+Reinforcement Learning Only, in *Annual Meeting of the Association for Computational Linguistics (ACL) 2026, (CORE A\*, **Oral**, Main)*
 
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Does Homophily Help in Robust Test-time Node Classification?, in *ACM International Conference on Web Search and Data Mining (WSDM) 2026 (CORE A, **Oral**)*
 
-Yanran Tang, **Ruihong Qiu**, Yilun Liu, Xue Li, Zi Huang, LEXA: Legal case retrieval via graph contrastive learning with contextualised LLM embeddings, in *World Wide Web Journal*
+Yanran Tang, **Ruihong Qiu**, Hongzhi Yin, Xue Li, Zi Huang, Cassette: Case-to-Case Structural Distillation for Efficient Legal Case Retrieval, in *Transactions on Information Systems (TOIS)*
+
+Yanran Tang, **Ruihong Qiu**, Yilun Liu, Xue Li, Zi Huang, LEXA: Legal case retrieval via graph contrastive learning with contextualised LLM embeddings, in *World Wide Web Journal (WWWJ)*
 
 **2025**
 

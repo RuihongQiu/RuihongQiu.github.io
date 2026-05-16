@@ -51,7 +51,28 @@ td, th {
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="https://pbs.twimg.com/media/HGe1yq7aAAADq5s?format=jpg&name=4096x4096" alt="PontTuset" width="200" style="border-style: none">
+              <img src="https://pbs.twimg.com/media/HHiTbomaMAAmSQI?format=jpg&name=large" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning
+</strong>
+              <br>
+              Yan Jiang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              ICML 2026
+              <br>
+            <a href="https://arxiv.org/pdf/2605.02263" target="_blank">arXiv</a> /
+              <a href="https://github.com/YanJiangJerry/Block-R1" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We identify a monotonic entropy descent scenario in the block decoding for dLLMs's correct generation. We further develop a RL post-training method to achieve this descent with a dynamic size block mechanism.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://github.com/superallen13/TRN-R1-Zero/blob/master/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
             </td>
             <td width="75%" valign="middle">
               <strong>TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only
@@ -70,12 +91,94 @@ td, th {
               </p>
             </td>
           </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://github.com/YanJiangJerry/Block-R1/raw/main/Logo.png" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>Block-R1: Rethinking the Role of Block Size in Multi-domain Reinforcement Learning for Diffusion Large Language Models
+</strong>
+              <br>
+              Yan Jiang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              Preprint
+              <br>
+            <a href="https://arxiv.org/abs/2605.11726" target="_blank">arXiv</a> /
+              <a href="https://github.com/YanJiangJerry/Block-R1" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We introduce a new dataset on block size for dLLMs and a new RL post-training frameworks for dLLMs.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://arxiv.org/html/2604.23994v1/x1.png" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>When to Commit? Towards Variable-Size Self-Contained Blocks for Discrete Diffusion Language Models
+</strong>
+              <br>
+              Danny Wang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              Preprint
+              <br>
+            <a href="https://arxiv.org/abs/2604.23994" target="_blank">arXiv</a>
+              <p></p>
+              <p></p>
+              <p>
+                We formally define future-aware and no-future criteria for self-contained blocks and a novel variable-size self-contained blocks methods for dLLMs.
+              </p>
+            </td>
+          </tr>
 </tbody>
 </table>
 
 ## Out-of-distribution on Graphs
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://pbs.twimg.com/media/HIP5GK8a0AA02ff?format=jpg&name=4096x4096" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>What Information Matters? Graph Out-of-Distribution Detection via Tri-Component Information Decomposition</strong>
+              <br>
+              Danny Wang, <strong>Ruihong Qiu</strong>, Guangdong Bai, Zi Huang
+              <br>
+              ICML 2026
+              <br>
+            <a href="https://arxiv.org/abs/2605.13032" target="_blank">arXiv</a> /
+              <a href="https://github.com/DannyW618/TIDE" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We propose TIDE, an information decomposition framework that separates feature, structure, and joint signals in graph neural networks, using an information bottleneck objective to improve OOD detection by filtering spurious information.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://pbs.twimg.com/media/HIXZkfWasAAo2Ki?format=jpg&name=large" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>GFMate: Empowering Graph Foundation Models with Pre-training-agnostic Test-time Prompt Tuning
+</strong>
+              <br>
+              Yan Jiang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              ICML 2026
+              <br>
+            <a href="https://arxiv.org/abs/2605.14809" target="_blank">arXiv</a> /
+              <a href="https://github.com/YanJiangJerry/GFMate" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We propose GFMate, a pre-training-agnostic test-time prompt tuning framework that uses centroid and layer prompts to adapt GFMs by leveraging both labelled and unlabelled target data.
+              </p>
+            </td>
+          </tr>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
               <img src="https://dannyw618.github.io/images/text-topo.png" alt="PontTuset" width="200" style="border-style: none">
@@ -213,6 +316,26 @@ td, th {
               <img src="../images/caselink.jpg" alt="PontTuset" width="200" style="border-style: none">
             </td>
             <td width="75%" valign="middle">
+              <strong>Cassette: Case-to-Case Structural Distillation for Efficient Legal Case Retrieval</strong>
+              <br>
+              Yanran Tang, <strong>Ruihong Qiu</strong>, Hongzhi Yin, Xue Li, Zi Huang
+              <br>
+              TOIS 2026
+              <br>
+              <a href="https://arxiv.org/abs/2403.17780" target="_blank">arXiv</a> /
+              <a href="https://github.com/yanran-tang/Cassette/" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We develop a distillation strategy for case-to-case graph-based method (see our CaseLink below) acceleration for legal case retrieval.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="../images/caselink.jpg" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
               <strong>CaseLink: Inductive Graph Learning for Legal Case Retrieval</strong>
               <br>
               Yanran Tang, <strong>Ruihong Qiu</strong>, Hongzhi Yin, Xue Li, Zi Huang
@@ -307,6 +430,6 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 22/04/2026.
+Updated on 16/05/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>
