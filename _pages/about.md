@@ -313,7 +313,7 @@ td, th {
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/caselink.jpg" alt="PontTuset" width="200" style="border-style: none">
+              <img src="https://dl.acm.org/cms/10.1145/3816732/asset/355a175e-2b15-410e-8170-ca8e802be5b1/assets/images/large/tois-2025-0614-f02.jpg" alt="PontTuset" width="200" style="border-style: none">
             </td>
             <td width="75%" valign="middle">
               <strong>Cassette: Case-to-Case Structural Distillation for Efficient Legal Case Retrieval</strong>
@@ -430,6 +430,6 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 16/05/2026.
+Updated on 20/07/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>
