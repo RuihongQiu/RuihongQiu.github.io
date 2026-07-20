@@ -322,7 +322,7 @@ td, th {
               <br>
               TOIS 2026
               <br>
-              <a href="https://arxiv.org/abs/2403.17780" target="_blank">arXiv</a> /
+              <a href="https://dl.acm.org/doi/full/10.1145/3816732" target="_blank">Paper</a> /
               <a href="https://github.com/yanran-tang/Cassette/" target="_blank">code</a>
               <p></p>
               <p></p>
@@ -353,26 +353,6 @@ td, th {
           </tr>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/casegnn++.png" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>CaseGNN++: Graph Contrastive Learning for Legal Case Retrieval with Graph Augmentation</strong>
-              <br>
-              Yanran Tang, <strong>Ruihong Qiu</strong>, Yilun Liu, Xue Li, Zi Huang
-              <br>
-              TOIS 2024 (under review)
-              <br>
-              <a href="https://arxiv.org/abs/2405.11791" target="_blank">arXiv</a> /
-              <a href="https://github.com/yanran-tang/CaseGNN" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce an extended CaseGNN++ method with graph augmentations based on the CaseGNN framework.
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
               <img src="../images/casegnn.jpg" alt="PontTuset" width="200" style="border-style: none">
             </td>
             <td width="75%" valign="middle">
@@ -396,6 +376,8 @@ td, th {
 
 Team
 =====
+* Katie Le, UQ EECS PhD (7.2026-, co-advise with Helen Huang)
+* Zhongyi Yu, UQ EECS PhD (7.2026-, co-advise with Helen Huang)
 * Xiaoguang Qiao, UQ EECS PhD (1.2026-, co-advise with Helen Huang and Yujun Cai)
 * Xiaoqian Hu, UQ EECS PhD (10.2025-, co-advise with Sen Wang)
 * Chenke Xu, UQ EECS PhD (7.2025-, co-advise with Xue Li)
