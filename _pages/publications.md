@@ -48,7 +48,7 @@ Yanran Tang, **Ruihong Qiu**, Yilun Liu, Xue Li, Zi Huang, LEXA: Legal case retr
 
 Danny Wang\*, **Ruihong Qiu**, Guangdong Bai, Zi Huang, GOLD: Graph Out-of-Distribution Detection via Implicit Adversarial Latent Generation, in *International Conference of Learning Representation (ICLR) 2025 (CORE A\*, **Spotlight**)*
 
-Danny Wang\*, **Ruihong Qiu**, Guangdong Bai, Zi Huang, Text Meets Topology: Rethinking Out-of-distribution Detection in Text-Rich Networks, in *Empirical Methods in Natural Language Processing (EMNLP) 2025 (CORE A\*, **Main**)*
+Danny Wang\*, **Ruihong Qiu**, Guangdong Bai, Zi Huang, Text Meets Topology: Rethinking Out-of-distribution Detection in Text-Rich Networks, in *Empirical Methods in Natural Language Processing (EMNLP) 2025 (CORE A\*, Main)*
 
 Yi Zhang\*, **Ruihong Qiu**, Xuwei Xu, Jiajun Liu, Sen Wang, DARLR: Dual-Agent Offline Reinforcement Learning for Recommender Systems with Dynamic Reward, in *International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) 2025 (CORE A\*)*
 
