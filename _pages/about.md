@@ -21,6 +21,8 @@ Previously, I worked on IR, RecSys, GNNs, and GFMs.
 Recruitment
 =====
 I am actively looking for **(1-2) self-motivated PhD students in Year 2027, all fully funded!**
+
+Read before emailing:
 * <a href="./recruit-phd">[For prospective PhD students]</a> <a href="./recruit-phd-cn">/ [博士招生中文]</a>.
 * <a href="./recruit-thesis">[For master thesis, bachelor honours or Summer/Winter Research students at UQ]</a>.
 * <a href="./recruit-intern">[For interns / visitors]</a>.
@@ -47,7 +49,7 @@ td, th {
 }
 </style>
 
-## LLM Post-training
+## Diffusion LLMs
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
@@ -67,27 +69,6 @@ td, th {
               <p></p>
               <p>
                 We identify a monotonic entropy descent scenario in the block decoding for dLLMs's correct generation. We further develop a RL post-training method to achieve this descent with a dynamic size block mechanism.
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="https://github.com/superallen13/TRN-R1-Zero/blob/master/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only
-</strong>
-              <br>
-              Yilun Liu, <strong>Ruihong Qiu</strong>, Zi Huang
-              <br>
-              ACL 2026 (<strong>Main, Oral</strong>)
-              <br>
-            <a href="https://arxiv.org/abs/2604.19070" target="_blank">arXiv</a> /
-              <a href="https://github.com/superallen13/TRN-R1-Zero" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce TRN-R1-Zero, a RL-based LLM post-training method for effective reasoning over text-rich networks, such as citation, hyperlink, social and co-purchase domains.
               </p>
             </td>
           </tr>
@@ -129,6 +110,53 @@ td, th {
               <p></p>
               <p>
                 We formally define future-aware and no-future criteria for self-contained blocks and a novel variable-size self-contained blocks methods for dLLMs.
+              </p>
+            </td>
+          </tr>
+</tbody>
+</table>
+
+## LLM Reasoning with Structure
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://github.com/superallen13/TRN-R1-Zero/blob/master/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation
+</strong>
+              <br>
+              Yilun Liu, Boyu Luo, Yanran Tang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              EMNLP 2026 (<strong>Main</strong>)
+              <br>
+            <a href="https://arxiv.org/abs/2604.19070" target="_blank">arXiv coming soon</a> /
+              <a href="https://anonymous.4open.science/r/cny-codebase" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We introduce OPSD objective to train an agentic neighbourhood exploration for LLM reasoning on structures to deal with the long context problems.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://github.com/superallen13/TRN-R1-Zero/blob/master/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only
+</strong>
+              <br>
+              Yilun Liu, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              ACL 2026 (<strong>Main</strong>)
+              <br>
+            <a href="https://arxiv.org/abs/2604.19070" target="_blank">arXiv</a> /
+              <a href="https://github.com/superallen13/TRN-R1-Zero" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We introduce TRN-R1-Zero, a RL-based LLM post-training method for effective reasoning over text-rich networks, such as citation, hyperlink, social and co-purchase domains.
               </p>
             </td>
           </tr>
@@ -412,6 +440,6 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 20/07/2026.
+Updated on 22/08/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>

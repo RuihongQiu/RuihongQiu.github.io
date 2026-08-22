@@ -27,6 +27,8 @@ Full collection of publications on <a href="https://scholar.google.com/citations
 
 **2026**
 
+Yilun Liu\*, Boyu Luo, Yanran Tang, **Ruihong Qiu**, Zi Huang, Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation, in *Empirical Methods in Natural Language Processing (EMNLP) 2026, (CORE A\*, Main)*
+
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
 
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, GFMate: Empowering Graph Foundation Models with Pre-training-agnostic Test-time Prompt Tuning, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
@@ -34,7 +36,7 @@ Yan Jiang\*, **Ruihong Qiu**, Zi Huang, GFMate: Empowering Graph Foundation Mode
 Danny Wang\*, **Ruihong Qiu**, Zi Huang, What Information Matters? Graph Out-of-Distribution Detection via Tri-Component Information Decomposition, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
 
 Yilun Liu\*, **Ruihong Qiu**, Zi Huang, TRN-R1-Zero: Text-rich Network Reasoning via LLMs with
-Reinforcement Learning Only, in *Annual Meeting of the Association for Computational Linguistics (ACL) 2026, (CORE A\*, **Oral**, Main)*
+Reinforcement Learning Only, in *Annual Meeting of the Association for Computational Linguistics (ACL) 2026, (CORE A\*, Main)*
 
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Does Homophily Help in Robust Test-time Node Classification?, in *ACM International Conference on Web Search and Data Mining (WSDM) 2026 (CORE A, **Oral**)*
 
