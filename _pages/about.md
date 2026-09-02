@@ -120,7 +120,7 @@ td, th {
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
           <tr>
             <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="https://github.com/superallen13/TRN-R1-Zero/blob/master/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
+              <img src="https://github.com/superallen13/CNY/blob/main/figs/framework.png?raw=true" alt="PontTuset" width="200" style="border-style: none">
             </td>
             <td width="75%" valign="middle">
               <strong>Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation
@@ -130,8 +130,8 @@ td, th {
               <br>
               EMNLP 2026 (<strong>Main</strong>)
               <br>
-            <a href="https://arxiv.org/abs/2604.19070" target="_blank">arXiv coming soon</a> /
-              <a href="https://anonymous.4open.science/r/cny-codebase" target="_blank">code</a>
+            <a href="https://arxiv.org/abs/2608.29588" target="_blank">arXiv</a> /
+              <a href="https://github.com/superallen13/CNY" target="_blank">code</a>
               <p></p>
               <p></p>
               <p>
