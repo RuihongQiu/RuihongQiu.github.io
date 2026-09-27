@@ -82,7 +82,7 @@ td, th {
               <br>
               Yan Jiang, <strong>Ruihong Qiu</strong>, Zi Huang
               <br>
-              Preprint
+              NeurIPS 2026, Evaluation and Datasets
               <br>
             <a href="https://arxiv.org/abs/2605.11726" target="_blank">arXiv</a> /
               <a href="https://github.com/YanJiangJerry/Block-R1" target="_blank">code</a>
@@ -408,7 +408,6 @@ Team
 * Zhongyi Yu, UQ EECS PhD (7.2026-, co-advise with Helen Huang)
 * Xiaoguang Qiao, UQ EECS PhD (1.2026-, co-advise with Helen Huang and Yujun Cai)
 * Xiaoqian Hu, UQ EECS PhD (10.2025-, co-advise with Sen Wang)
-* Chenke Xu, UQ EECS PhD (7.2025-, co-advise with Xue Li)
 * Boyu Luo, UQ EECS PhD (7.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://yanjiangjerry.github.io/" target="_blank"> Yan Jiang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://www.linkedin.com/in/danny-wang-374581217/" target="_blank"> Danny Wang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
@@ -417,8 +416,9 @@ Team
 
 Alumni
 =====
-* Yi Zhang, UQ EECS PhD -> SMU Postdoc (7.2024-12.2025, co-advise with Sen Wang and Jiajun Liu)
-* <a href="https://acweb.uq.edu.au/profile/1183/jingyu" target="_blank"> Jingyu Ge</a>, UQ ACWEB PhD -> UQ ACWEB Postdoc (1.2022-12.2025, co-advise with Zhiguo Yuan, Helen Huang, and Jiuling Li)
+* <a href="https://acweb.uq.edu.au/profile/1183/jingyu" target="_blank"> Jingyu Ge</a>, 2026 UQ ACWEB PhD -> UQ ACWEB Postdoc (co-advise with Zhiguo Yuan, Helen Huang, and Jiuling Li)
+* Chuan Yan, 2026 UQ EECS PhD -> CityU HK Postdoc (co-advise with helen Huang)
+* Yi Zhang, 2025 UQ EECS PhD -> SMU Postdoc (co-advise with Sen Wang and Jiajun Liu)
 
 <!-- Teaching
 =====
@@ -440,7 +440,7 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 22/08/2026.
+Updated on 27/09/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>
 

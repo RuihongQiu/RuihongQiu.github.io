@@ -27,6 +27,8 @@ Full collection of publications on <a href="https://scholar.google.com/citations
 
 **2026**
 
+Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Block-R1: Rethinking the Role of Block Size in Multi-domain Reinforcement Learning for Diffusion Large Language Models, in *Annual Conference on Neural Information Processing Systems (NeurIPS) 2026 (Evaluation and Datasets, CORE A\*)*
+
 Yilun Liu\*, Boyu Luo, Yanran Tang, **Ruihong Qiu**, Zi Huang, Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation, in *Empirical Methods in Natural Language Processing (EMNLP) 2026, (CORE A\*, Main)*
 
 Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning, in *International Conference on Machine Learning (ICML) 2026 (CORE A\*)*
