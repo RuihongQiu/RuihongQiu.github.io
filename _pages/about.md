@@ -163,6 +163,54 @@ td, th {
 </tbody>
 </table>
 
+## Agentic RL
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://arxiv.org/html/2611.36217v1/fig_overview.png" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations
+</strong>
+              <br>
+              Boyu Luo, Yilun Liu, Yanran Tang, <strong>Ruihong Qiu</strong>, Zi Huang
+              <br>
+              EACL 2027, Findings
+              <br>
+            <a href="https://arxiv.org/abs/2611.36217" target="_blank">arXiv</a> /
+              <a href="https://github.com/WilfridLuo/agri-gym" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We propose an agricultural agentic consultation benchmark with a holistic pipeline of data input, modelling, output and evaluations. We also provide an RL recipe on building a dedicated LLM agent with our framework.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
+              <img src="https://arxiv.org/html/2611.29969v1/CARE-3D.png" alt="PontTuset" width="200" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <strong>CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes
+</strong>
+              <br>
+              Xiaoqian Hu, <strong>Ruihong Qiu</strong>, Yanran Tang, Sen Wang
+              <br>
+              EACL 2027, Findings
+              <br>
+            <a href="https://arxiv.org/abs/2611.29969" target="_blank">arXiv</a> /
+              <a href="https://github.com/xiaoqian-UQ/CARE-3D" target="_blank">code</a>
+              <p></p>
+              <p></p>
+              <p>
+                We develop an agentic RL framework for 3D scene understanding via grounding evidence with learning to call tools in 3D space.
+              </p>
+            </td>
+          </tr>
+</tbody>
+</table>
+
 ## Out-of-distribution on Graphs
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
@@ -270,72 +318,6 @@ td, th {
 </tbody>
 </table>
 
-## Graph Condensation
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/gcondenser.png" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>GCondenser: Benchmarking Graph Condensation</strong>
-              <br>
-              Yilun Liu, <strong>Ruihong Qiu</strong>, Zi Huang
-              <br>
-              CIKM 2025
-              <br>
-              <a href="https://arxiv.org/abs/2405.14246" target="_blank">arXiv</a> /
-              <a href="https://github.com/superallen13/GCondenser" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a benchmark for graph condensation with a thorough methodology development method and an extensive evaluation protocol.
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/puma.png" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>PUMA: Efficient Continual Graph Learning with Graph Condensation</strong>
-              <br>
-              Yilun Liu, <strong>Ruihong Qiu</strong>, Yanran Tang, Hongzhi Yin, Zi Huang
-              <br>
-              TKDE 2024
-              <br>
-              <a href="https://arxiv.org/abs/2312.14439" target="_blank">arXiv</a> /
-              <a href="https://github.com/superallen13/PUMA" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We extend the Condense-and-Train (CaT) continual graph learning algorithm with a more efficient and effective, psudo-label guided memory bank (PUMA🐆) framework.
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:0 12px 0 0;width:25%;vertical-align:middle">
-              <img src="../images/cat.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
-              <strong>CaT: Balanced Continual Graph Learning with Graph Condensation</strong>
-              <br>
-              Yilun Liu, <strong>Ruihong Qiu</strong>, Zi Huang
-              <br>
-              ICDM 2023
-              <br>
-              <a href="https://arxiv.org/abs/2309.09455" target="_blank">arXiv</a> /
-              <a href="https://github.com/superallen13/CaT-CGL" target="_blank">code</a>
-              <p></p>
-              <p></p>
-              <p>
-                We introduce a Condense-and-Train (CaT🐱) memory-based continual graph learning algorithm using graph condensation to construct a more representative memory bank. And a Train-in-Memory continual learning scheme can further alleviate the imbalanced training issue in Class Incremental Learning.
-              </p>
-            </td>
-          </tr>
-</tbody>
-</table>
-
 ## Legal Case Retrieval
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;font-size:1em;"><tbody>
@@ -431,7 +413,7 @@ Alumni
 
 Service
 =====
-* Conference organisation: Area Chair at <a href="http://tcci.ccf.org.cn/conference/2025/cfp.php" target="_blank"> NLPCC'25</a>; PhD Symposium Co-Chair at <a href="https://www2025.thewebconf.org/organizing-committee" target="_blank"> WWW'25</a>; Program Committee Co-Chair at <a href="https://adc2023.github.io/organisation" target="_blank"> ADC'23</a>; PhD Forum Co-Chair at <a href="https://ajcai2023.org/committee.html" target="_blank"> AJCAI'23</a>
+* Conference organisation: Area Chair at Web Conf'27, ARR'26, <a href="http://tcci.ccf.org.cn/conference/2025/cfp.php" target="_blank"> NLPCC'25</a>; PhD Symposium Co-Chair at <a href="https://www2025.thewebconf.org/organizing-committee" target="_blank"> WWW'25</a>; Program Committee Co-Chair at <a href="https://adc2023.github.io/organisation" target="_blank"> ADC'23</a>; PhD Forum Co-Chair at <a href="https://ajcai2023.org/committee.html" target="_blank"> AJCAI'23</a>
 
 <!-- * Reviewer: TKDE, TNNLS, TOIS, TPAMI, WWWJ
 * PC member: ACML'20, AJCAI'23, CIKM'24'23'22'21'20, DASFAA'24'23, ICDE'20, ICDM'22'21, ICMR'23, IJCAI'24'23'20, SIGIR'24'23'20'19, SIGIR-AP'23, SIGMOD'20, VLDB'22'21, WSDM'23'22'21, WWW'25 -->
@@ -440,7 +422,7 @@ MISC
 =====
 I speak Cantonese, Mandarin and English.
 
-Updated on 27/09/2026.
+Updated on 30/11/2026.
 
 <a href="https://clustrmaps.com/site/19s77" style='display:none'><img src="//www.clustrmaps.com/map_v2.png?d=Tw7Q8kLeNymu7TJ95nz0DUJimmzCD4OCbzDHoJdERuY&cl=ffffff"></a>
 

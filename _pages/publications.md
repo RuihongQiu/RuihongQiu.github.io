@@ -25,9 +25,15 @@ Full collection of publications on <a href="https://scholar.google.com/citations
   {% endif %}
 {% endfor %} -->
 
+**2027**
+
+Boyu Luo\*, Yilun Liu, Yanran Tang, **Ruihong Qiu**,Zi Huang, AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations, in *Conference of the European Chapter of the Association for Computational Linguistics (EACL) 2027 (CORE A, Findings)*
+
+Xiaoqian Hu\*, **Ruihong Qiu**, Yanran Tang, Sen Wang, CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes, in *Conference of the European Chapter of the Association for Computational Linguistics (EACL) 2027 (CORE A, Findings)*
+
 **2026**
 
-Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Block-R1: Rethinking the Role of Block Size in Multi-domain Reinforcement Learning for Diffusion Large Language Models, in *Annual Conference on Neural Information Processing Systems (NeurIPS) 2026 (Evaluation and Datasets, CORE A\*)*
+Yan Jiang\*, **Ruihong Qiu**, Zi Huang, Block-R1: Rethinking the Role of Block Size in Multi-domain Reinforcement Learning for Diffusion Large Language Models, in *Annual Conference on Neural Information Processing Systems (NeurIPS) 2026 (CORE A\*, Evaluation and Datasets)*
 
 Yilun Liu\*, Boyu Luo, Yanran Tang, **Ruihong Qiu**, Zi Huang, Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation, in *Empirical Methods in Natural Language Processing (EMNLP) 2026, (CORE A\*, Main)*
 
