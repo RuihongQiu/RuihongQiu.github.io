@@ -16,7 +16,7 @@ My current research mainly focuses on:
 2. **Agentic RL**.
 3. **Diffusion LLM**.
 
-Previously, I worked on IR, RecSys, GNNs, and GFMs.
+Previously, I worked on IR, RecSys, GNNs, and GFMs. But I don't work on these topics anymore.
 
 Recruitment
 =====
@@ -29,6 +29,8 @@ Read before emailing:
 
 Recent News
 =====
+* 10.2026 ARC Research Hub funded, "ARC Research Hub for Sustainable and Climate Smart Wastewater Solutions (SUCCESS)" (2026-2031)
+
 * 10.2025 Our paper, "Beyond Static LLM Policies: Imitation-Enhanced Reinforcement Learning for Recommendation" is selected as Best Paper Finalist, ICDM 2025.
 
 * 08.2024 ARC DECRA project funded, "Lifelong Paradigms for Versatile, Robust and Agile Recommender Systems" (2025-2028)

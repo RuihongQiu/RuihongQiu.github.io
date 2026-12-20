@@ -27,6 +27,12 @@ Full collection of publications on <a href="https://scholar.google.com/citations
 
 **2027**
 
+Yan Jiang\*, Yanran Tang, Sirui Tang, **Ruihong Qiu**, Zi Huang, Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment, in *International Conference of Learning Representation (ICLR) 2027 (CORE A\*)*
+
+Yan Jiang\*, Yanran Tang, **Ruihong Qiu**, Zi Huang, HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models, in *International Conference of Learning Representation (ICLR) 2027 (CORE A\*)*
+
+Bowen Yuan, Danny Wang\*, **Ruihong Qiu**, Zijian Wang, Zi Huang, Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning, in *International Conference of Learning Representation (ICLR) 2027 (CORE A\*)*
+
 Boyu Luo\*, Yilun Liu, Yanran Tang, **Ruihong Qiu**,Zi Huang, AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations, in *Conference of the European Chapter of the Association for Computational Linguistics (EACL) 2027 (CORE A, Findings)*
 
 Xiaoqian Hu\*, **Ruihong Qiu**, Yanran Tang, Sen Wang, CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes, in *Conference of the European Chapter of the Association for Computational Linguistics (EACL) 2027 (CORE A, Findings)*
