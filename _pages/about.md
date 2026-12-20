@@ -388,6 +388,7 @@ td, th {
 
 Team
 =====
+* Haochen Luo, UQ EECS PhD (1.2027-, co-advise with Helen Huang)
 * Katie Le, UQ EECS PhD (7.2026-, co-advise with Helen Huang)
 * Zhongyi Yu, UQ EECS PhD (7.2026-, co-advise with Helen Huang)
 * Xiaoguang Qiao, UQ EECS PhD (1.2026-, co-advise with Helen Huang and Yujun Cai)
@@ -396,12 +397,12 @@ Team
 * <a href="https://yanjiangjerry.github.io/" target="_blank"> Yan Jiang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://www.linkedin.com/in/danny-wang-374581217/" target="_blank"> Danny Wang</a>, UQ EECS PhD (1.2024-, co-advise with Helen Huang and Guangdong Bai)
 * <a href="https://www.linkedin.com/in/hrishi-patel24/" target="_blank"> Hrishikesh Patel</a>, UQ EECS PhD (4.2023, co-advise with Sen Wang)
-* <a href="https://www.linkedin.com/in/yilun-allen-liu-a6b7b7190/" target="_blank"> Yilun Liu</a>, UQ EECS PhD (1.2023-, co-advise with Helen Huang)
 
 Alumni
 =====
+* <a href="https://www.linkedin.com/in/yilun-allen-liu-a6b7b7190/" target="_blank"> Yilun Liu</a>, 2026 UQ EECS PhD -> UQ EECS Postdoc (co-advise with Helen Huang)
 * <a href="https://acweb.uq.edu.au/profile/1183/jingyu" target="_blank"> Jingyu Ge</a>, 2026 UQ ACWEB PhD -> UQ ACWEB Postdoc (co-advise with Zhiguo Yuan, Helen Huang, and Jiuling Li)
-* Chuan Yan, 2026 UQ EECS PhD -> CityU HK Postdoc (co-advise with helen Huang)
+* Chuan Yan, 2026 UQ EECS PhD -> CityU HK Postdoc (co-advise with Helen Huang)
 * Yi Zhang, 2025 UQ EECS PhD -> SMU Postdoc (co-advise with Sen Wang and Jiajun Liu)
 
 <!-- Teaching
@@ -415,7 +416,7 @@ Alumni
 
 Service
 =====
-* Conference organisation: Area Chair at Web Conf'27, ARR'26, <a href="http://tcci.ccf.org.cn/conference/2025/cfp.php" target="_blank"> NLPCC'25</a>; PhD Symposium Co-Chair at <a href="https://www2025.thewebconf.org/organizing-committee" target="_blank"> WWW'25</a>; Program Committee Co-Chair at <a href="https://adc2023.github.io/organisation" target="_blank"> ADC'23</a>; PhD Forum Co-Chair at <a href="https://ajcai2023.org/committee.html" target="_blank"> AJCAI'23</a>
+* Conference organisation: Area Chair at WWW'27, ARR'26, <a href="http://tcci.ccf.org.cn/conference/2025/cfp.php" target="_blank"> NLPCC'25</a>; PhD Symposium Co-Chair at <a href="https://www2025.thewebconf.org/organizing-committee" target="_blank"> WWW'25</a>; Program Committee Co-Chair at <a href="https://adc2023.github.io/organisation" target="_blank"> ADC'23</a>; PhD Forum Co-Chair at <a href="https://ajcai2023.org/committee.html" target="_blank"> AJCAI'23</a>
 
 <!-- * Reviewer: TKDE, TNNLS, TOIS, TPAMI, WWWJ
 * PC member: ACML'20, AJCAI'23, CIKM'24'23'22'21'20, DASFAA'24'23, ICDE'20, ICDM'22'21, ICMR'23, IJCAI'24'23'20, SIGIR'24'23'20'19, SIGIR-AP'23, SIGMOD'20, VLDB'22'21, WSDM'23'22'21, WWW'25 -->
