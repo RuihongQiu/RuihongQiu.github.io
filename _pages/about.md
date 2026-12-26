@@ -9,7 +9,9 @@ redirect_from:
 ---
 邱瑞鸿 /`ray hong chill/
 
-I am currently an Assistant Professor and an ARC DECRA fellow (2025-2028) in <a href="https://eecs.uq.edu.au/" target="_blank"> School of Electrical Engineering and Computer Science (EECS)</a> at <a href="https://www.uq.edu.au" target="_blank"> The University of Queensland (UQ)</a>. Here is my short <a href="./bio">bio</a>.
+I am a faculty member and an ARC DECRA Fellow (2025-2028) in the <a href="https://eecs.uq.edu.au/" target="_blank"> School of Electrical Engineering and Computer Science (EECS)</a> at <a href="https://www.uq.edu.au" target="_blank"> The University of Queensland (UQ)</a>, Australia, where I lead an independent research group developing machine learning methods to help people find relevant information, reason about it, and make informed decisions.
+
+I joined UQ as a Lecturer (equivalent to an Assistant Professor in North America) in 2024 and was promoted to Senior Lecturer in 2027. Here is my short <a href="./bio">bio</a>.
 
 My current research mainly focuses on:
 1. **LLM post-training**.
